@@ -2,33 +2,35 @@
 
 ## Getting Started
 * [Installation Guide](Installation)
-* [Development Setup](Getting-Started/Development-Environment)
-* [First Application](Getting-Started/First-Application)
+* [Development Environment](Development-Environment)
+* [First Application](First-Application)
+* [Quick Start](Quick-Start)
 
 ## Architecture
-* [Platform Overview](Architecture/Platform-Overview)
-* [Applications Layer](Architecture/Applications)
-* [Platform Services](Architecture/Platform-Services)
-* [Communication](Architecture/Communication)
-* [Database & Storage](Architecture/Database-Storage)
+* [Platform Overview](Platform-Overview)
+* [Core Platform](Core-Platform)
+* [Overview](Overview)
 
 ## Development
-* [Service Development](Development/Services)
-* [Module System](Development/Modules)
-* [Database Design](Development/Database-Design)
-* [Testing](Development/Testing)
+* [Services](Services)
+* [Modules](Modules)
+* [Database Design](Database-Design)
+* [Testing](Testing)
+* [Best Practices](Best-Practices)
 
 ## Deployment
-* [Docker Deployment](Deployment/Docker)
-* [Cloud Providers](Deployment/Cloud-Providers)
-  * [AWS](Deployment/AWS)
-  * [Azure](Deployment/Azure)
-  * [GCP](Deployment/GCP)
-* [Infrastructure as Code](Deployment/Infrastructure-as-Code)
+* [Docker](Docker)
+* [Kubernetes](Kubernetes)
+* [Cloud Providers](Cloud-Providers)
+* [Infrastructure as Code](Infrastructure-as-Code)
+* [Overview](Overview)
 
-## Resources
+## Reference
 * [API Reference](https://api.mixcore.org)
 * [Community Forum](https://github.com/mixcore/mix.core/discussions)
 * [Issue Tracker](https://github.com/mixcore/mix.core/issues)
 * [Contributing Guide](https://github.com/mixcore/mix.core/blob/main/CONTRIBUTING.md)
-* [Code of Conduct](https://github.com/mixcore/mix.core/blob/main/CODE_OF_CONDUCT.md) 
+
+## Troubleshooting
+* [Troubleshooting Guide](Troubleshooting)
+* [FAQ](FAQ) 

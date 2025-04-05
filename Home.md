@@ -36,26 +36,27 @@ Mixcore CMS is built on a modular microservices architecture with the following 
 
 ## Quick Start
 
-- [Installation Guide]({% link Installation.md %})
-- [Development Setup]({% link Getting-Started/Development-Environment.md %})
-- [First Application]({% link Getting-Started/First-Application.md %})
+- [Installation Guide](Installation)
+- [Development Environment](Getting-Started/Development-Environment)
+- [First Application](Getting-Started/First-Application)
+- [Quick Start Guide](Getting-Started/Quick-Start)
 
 ## Development
 
-- [Platform Architecture]({% link Architecture/Platform-Overview.md %})
-- [Service Development]({% link Development/Services.md %})
-- [Module System]({% link Development/Modules.md %})
-- [Database Design]({% link Development/Database-Design.md %})
-- [Testing]({% link Development/Testing.md %})
+- [Platform Overview](Architecture/Platform-Overview)
+- [Services](Development/Services)
+- [Modules](Development/Modules)
+- [Database Design](Development/Database-Design)
+- [Testing](Development/Testing)
+- [Best Practices](Development/Best-Practices)
 
 ## Deployment
 
-- [Docker Deployment]({% link Deployment/Docker.md %})
-- [Cloud Deployment]({% link Deployment/Cloud-Providers.md %})
-  - [AWS]({% link Deployment/AWS.md %})
-  - [Azure]({% link Deployment/Azure.md %})
-  - [GCP]({% link Deployment/GCP.md %})
-- [Infrastructure as Code]({% link Deployment/Infrastructure-as-Code.md %})
+- [Docker](Deployment/Docker)
+- [Kubernetes](Deployment/Kubernetes)
+- [Cloud Providers](Deployment/Cloud-Providers)
+- [Infrastructure as Code](Deployment/Infrastructure-as-Code)
+- [Overview](Deployment/Overview)
 
 ## Resources
 
@@ -76,8 +77,7 @@ Mixcore CMS is currently built on .NET 9.0 with the following key technologies:
 - GraphQL 8.4.1
 - SignalR 9.0.2
 
-## Additional Resources
+## Troubleshooting
 
-- [Best Practices]({% link Development/Best-Practices.md %}) - Coding standards, architecture patterns, and best practices
-- [Troubleshooting Guide]({% link Troubleshooting.md %}) - Solutions to common issues and how to resolve them
-- [FAQ]({% link FAQ.md %}) - Answers to frequently asked questions about Mixcore CMS
+- [Troubleshooting Guide](Troubleshooting)
+- [FAQ](FAQ)
