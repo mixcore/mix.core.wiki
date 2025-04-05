@@ -2,17 +2,17 @@
 
 Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET Core CMS & API Platform. This wiki contains comprehensive guides and documentation to help you get started with Mixcore CMS.
 
-## Quick Links
+## Quick Start
 
 - [Installation](Installation)
-- [Quick Start](Getting-Started/Quick-Start)
+- [Quick Start Guide](Getting-Started/Quick-Start)
 - [Development Environment](Getting-Started/Development-Environment)
 - [First Application](Getting-Started/First-Application)
 
-## Documentation Sections
+## Core Concepts
 
 ### Architecture
-- [Overview](Architecture/Overview)
+- [Architecture Overview](Architecture/Overview)
 - [Core Platform](Architecture/Core-Platform)
 
 ### Development
@@ -23,6 +23,10 @@ Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET 
 
 ### Deployment
 - [Overview](Deployment/Overview)
+- [Docker](Deployment/Docker)
+- [Kubernetes](Deployment/Kubernetes)
+- [Cloud Providers](Deployment/Cloud-Providers)
+- [Infrastructure as Code](Deployment/Infrastructure-as-Code)
 
 ## What's New
 
@@ -34,11 +38,8 @@ Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET 
   - New Portal Features
   - Advanced Deployment Options
 
-## Getting Help
+## Resources
 
 - [Community Forum](https://github.com/mixcore/mix.core/discussions)
 - [Issue Tracker](https://github.com/mixcore/mix.core/issues)
-
-## Contributing
-
-We welcome contributions to our documentation! Please see our [Contributing Guide](Contributing) for details.
+- [Contributing Guide](https://github.com/mixcore/mix.core/blob/main/CONTRIBUTING.md)
