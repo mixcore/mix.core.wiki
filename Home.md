@@ -4,13 +4,25 @@ Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET 
 
 ## Quick Links
 
-- [Getting Started](Getting-Started)
-- [Architecture](Architecture)
-- [Deployment](Deployment)
-- [Development](Development)
-- [API Reference](API-Reference)
-- [Security](Security)
-- [Troubleshooting](Troubleshooting)
+- [Installation](Installation)
+- [Quick Start](Getting-Started/Quick-Start)
+- [Development Environment](Getting-Started/Development-Environment)
+- [First Application](Getting-Started/First-Application)
+
+## Documentation Sections
+
+### Architecture
+- [Overview](Architecture/Overview)
+- [Core Platform](Architecture/Core-Platform)
+
+### Development
+- [Modules](Development/Modules)
+- [Services](Development/Services)
+- [Database Design](Development/Database-Design)
+- [Testing](Development/Testing)
+
+### Deployment
+- [Overview](Deployment/Overview)
 
 ## What's New
 
@@ -24,9 +36,8 @@ Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET 
 
 ## Getting Help
 
-- [Community Forum](https://community.mixcore.org)
+- [Community Forum](https://github.com/mixcore/mix.core/discussions)
 - [Issue Tracker](https://github.com/mixcore/mix.core/issues)
-- [Enterprise Support](https://github.com/mixcore/mix.core/wiki/Enterprise-Support)
 
 ## Contributing
 
