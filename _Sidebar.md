@@ -23,7 +23,7 @@
 * [Kubernetes](Kubernetes)
 * [Cloud Providers](Cloud-Providers)
 * [Infrastructure as Code](Infrastructure-as-Code)
-* [Overview](Overview)
+* [Deployment Overview](Overview)
 
 ## Reference
 * [API Reference](https://api.mixcore.org)

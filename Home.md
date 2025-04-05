@@ -37,26 +37,26 @@ Mixcore CMS is built on a modular microservices architecture with the following 
 ## Quick Start
 
 - [Installation Guide](Installation)
-- [Development Environment](Getting-Started/Development-Environment)
-- [First Application](Getting-Started/First-Application)
-- [Quick Start Guide](Getting-Started/Quick-Start)
+- [Development Environment](Development-Environment)
+- [First Application](First-Application)
+- [Quick Start Guide](Quick-Start)
 
 ## Development
 
-- [Platform Overview](Architecture/Platform-Overview)
-- [Services](Development/Services)
-- [Modules](Development/Modules)
-- [Database Design](Development/Database-Design)
-- [Testing](Development/Testing)
-- [Best Practices](Development/Best-Practices)
+- [Platform Overview](Platform-Overview)
+- [Services](Services)
+- [Modules](Modules)
+- [Database Design](Database-Design)
+- [Testing](Testing)
+- [Best Practices](Best-Practices)
 
 ## Deployment
 
-- [Docker](Deployment/Docker)
-- [Kubernetes](Deployment/Kubernetes)
-- [Cloud Providers](Deployment/Cloud-Providers)
-- [Infrastructure as Code](Deployment/Infrastructure-as-Code)
-- [Overview](Deployment/Overview)
+- [Docker](Docker)
+- [Kubernetes](Kubernetes)
+- [Cloud Providers](Cloud-Providers)
+- [Infrastructure as Code](Infrastructure-as-Code)
+- [Deployment Overview](Overview)
 
 ## Resources
 

@@ -4,8 +4,8 @@ This guide will cover Infrastructure as Code (IaC) deployment options for Mixcor
 
 ## Available Tools
 
-- [OpenTofu](Infrastructure-as-Code/OpenTofu)
-- [Terraform](Infrastructure-as-Code/Terraform)
+- [OpenTofu](OpenTofu)
+- [Terraform](Terraform)
 
 ## Coming Soon
 

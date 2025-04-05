@@ -4,9 +4,9 @@ This guide will cover deployment options for various cloud providers.
 
 ## Available Providers
 
-- [AWS](Cloud-Providers/AWS)
-- [Azure](Cloud-Providers/Azure)
-- [GCP](Cloud-Providers/GCP)
+- [AWS](AWS)
+- [Azure](Azure)
+- [GCP](GCP)
 
 ## Coming Soon
 
