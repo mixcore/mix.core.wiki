@@ -4,29 +4,29 @@ Welcome to the official documentation for Mixcore CMS, an enterprise-grade .NET 
 
 ## Quick Start
 
-- [Installation](Installation)
-- [Quick Start Guide](Getting-Started/Quick-Start)
-- [Development Environment](Getting-Started/Development-Environment)
-- [First Application](Getting-Started/First-Application)
+- [Installation](https://github.com/mixcore/mix.core/wiki/Installation)
+- [Quick Start Guide](https://github.com/mixcore/mix.core/wiki/Getting-Started/Quick-Start)
+- [Development Environment](https://github.com/mixcore/mix.core/wiki/Getting-Started/Development-Environment)
+- [First Application](https://github.com/mixcore/mix.core/wiki/Getting-Started/First-Application)
 
 ## Core Concepts
 
 ### Architecture
-- [Architecture Overview](Architecture/Overview)
-- [Core Platform](Architecture/Core-Platform)
+- [Architecture Overview](https://github.com/mixcore/mix.core/wiki/Architecture/Overview)
+- [Core Platform](https://github.com/mixcore/mix.core/wiki/Architecture/Core-Platform)
 
 ### Development
-- [Modules](Development/Modules)
-- [Services](Development/Services)
-- [Database Design](Development/Database-Design)
-- [Testing](Development/Testing)
+- [Modules](https://github.com/mixcore/mix.core/wiki/Development/Modules)
+- [Services](https://github.com/mixcore/mix.core/wiki/Development/Services)
+- [Database Design](https://github.com/mixcore/mix.core/wiki/Development/Database-Design)
+- [Testing](https://github.com/mixcore/mix.core/wiki/Development/Testing)
 
 ### Deployment
-- [Overview](Deployment/Overview)
-- [Docker](Deployment/Docker)
-- [Kubernetes](Deployment/Kubernetes)
-- [Cloud Providers](Deployment/Cloud-Providers)
-- [Infrastructure as Code](Deployment/Infrastructure-as-Code)
+- [Overview](https://github.com/mixcore/mix.core/wiki/Deployment/Overview)
+- [Docker](https://github.com/mixcore/mix.core/wiki/Deployment/Docker)
+- [Kubernetes](https://github.com/mixcore/mix.core/wiki/Deployment/Kubernetes)
+- [Cloud Providers](https://github.com/mixcore/mix.core/wiki/Deployment/Cloud-Providers)
+- [Infrastructure as Code](https://github.com/mixcore/mix.core/wiki/Deployment/Infrastructure-as-Code)
 
 ## What's New
 
