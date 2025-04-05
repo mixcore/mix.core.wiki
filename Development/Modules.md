@@ -288,10 +288,10 @@ public class MyServiceTests
 - [Service Development](Services)
 - [Database Design](Database-Design)
 - [Testing](Testing)
-- [Deployment](Deployment/Overview)
+- [Deployment Overview](Overview)
 
 ## Need Help?
 
 - Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-- Check the [Troubleshooting Guide](Troubleshooting/Common-Issues)
-- [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+- Check the [Troubleshooting Guide](Common-Issues)
+- [Contact Support](Overview) for enterprise assistance 

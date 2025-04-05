@@ -142,12 +142,12 @@ This guide will help you set up a complete development environment for Mixcore C
 
 - [Quick Start Guide](Quick-Start)
 - [First Application Tutorial](First-Application)
-- [Architecture Overview](Architecture/Overview)
+- [Architecture Overview](Overview)
 
 ## Troubleshooting
 
 If you encounter any issues during setup:
 
-1. Check the [Common Issues](Troubleshooting/Common-Issues) guide
+1. Check the [Common Issues](Common-Issues) guide
 2. Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-3. [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+3. [Contact Support](Overview) for enterprise assistance 

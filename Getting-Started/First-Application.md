@@ -182,12 +182,12 @@ This tutorial will guide you through creating your first Mixcore CMS application
 
 ## Next Steps
 
-- [Architecture Overview](Architecture/Overview)
-- [Module Development](Development/Modules)
-- [Service Development](Development/Services)
+- [Architecture Overview](Overview)
+- [Module Development](Modules)
+- [Service Development](Services)
 
 ## Need Help?
 
 - Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-- Check the [Troubleshooting Guide](Troubleshooting/Common-Issues)
-- [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+- Check the [Troubleshooting Guide](Common-Issues)
+- [Contact Support](Overview) for enterprise assistance 

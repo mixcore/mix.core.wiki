@@ -165,10 +165,10 @@ For more detailed troubleshooting, see the [Troubleshooting Guide](Troubleshooti
 
 ## Next Steps
 
-- [Quick Start Guide](Getting-Started/Quick-Start)
-- [Development Environment Setup](Getting-Started/Development-Environment)
-- [First Application](Getting-Started/First-Application)
-- [Best Practices](Development/Best-Practices)
+- [Quick Start Guide](Quick-Start)
+- [Development Environment Setup](Development-Environment)
+- [First Application](First-Application)
+- [Best Practices](Best-Practices)
 
 ## Need Help?
 

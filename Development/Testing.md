@@ -311,10 +311,10 @@ Add test execution to your CI pipeline:
 - [Module Development](Modules)
 - [Service Development](Services)
 - [Database Design](Database-Design)
-- [Deployment](Deployment/Overview)
+- [Deployment Overview](Overview)
 
 ## Need Help?
 
 - Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-- Check the [Troubleshooting Guide](Troubleshooting/Common-Issues)
-- [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+- Check the [Troubleshooting Guide](Common-Issues)
+- [Contact Support](Overview) for enterprise assistance 

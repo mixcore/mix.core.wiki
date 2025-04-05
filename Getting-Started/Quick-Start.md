@@ -86,10 +86,10 @@ This guide will help you get started with Mixcore CMS quickly. We'll cover the b
 
 - [Development Environment Setup](Development-Environment)
 - [First Application Tutorial](First-Application)
-- [Architecture Overview](Architecture/Overview)
+- [Architecture Overview](Overview)
 
 ## Need Help?
 
 - Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-- Check the [Troubleshooting Guide](Troubleshooting/Common-Issues)
-- [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+- Check the [Troubleshooting Guide](Common-Issues)
+- [Contact Support](Overview) for enterprise assistance 

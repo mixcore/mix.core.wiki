@@ -234,13 +234,13 @@ public interface ILogger
 
 ## Next Steps
 
-- [Module Development](Development/Modules)
-- [Service Development](Development/Services)
-- [Configuration Guide](Development/Configuration)
-- [Event System](Development/Event-System)
+- [Module Development](Modules)
+- [Service Development](Services)
+- [Configuration Guide](Configuration)
+- [Event System](Event-System)
 
 ## Need Help?
 
 - Visit our [Community Forum](https://github.com/mixcore/mix.core/discussions)
-- Check the [Troubleshooting Guide](Troubleshooting/Common-Issues)
-- [Contact Support](Enterprise-Support/Overview) for enterprise assistance 
+- Check the [Troubleshooting Guide](Common-Issues)
+- [Contact Support](Overview) for enterprise assistance 
