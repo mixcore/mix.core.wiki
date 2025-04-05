@@ -36,26 +36,26 @@ Mixcore CMS is built on a modular microservices architecture with the following 
 
 ## Quick Start
 
-- [Installation Guide](Installation)
-- [Development Setup](Getting-Started/Development-Environment)
-- [First Application](Getting-Started/First-Application)
+- [Installation Guide]({% link Installation.md %})
+- [Development Setup]({% link Getting-Started/Development-Environment.md %})
+- [First Application]({% link Getting-Started/First-Application.md %})
 
 ## Development
 
-- [Platform Architecture](Architecture/Platform-Overview)
-- [Service Development](Development/Services)
-- [Module System](Development/Modules)
-- [Database Design](Development/Database-Design)
-- [Testing](Development/Testing)
+- [Platform Architecture]({% link Architecture/Platform-Overview.md %})
+- [Service Development]({% link Development/Services.md %})
+- [Module System]({% link Development/Modules.md %})
+- [Database Design]({% link Development/Database-Design.md %})
+- [Testing]({% link Development/Testing.md %})
 
 ## Deployment
 
-- [Docker Deployment](Deployment/Docker)
-- [Cloud Deployment](Deployment/Cloud-Providers)
-  - [AWS](Deployment/AWS)
-  - [Azure](Deployment/Azure)
-  - [GCP](Deployment/GCP)
-- [Infrastructure as Code](Deployment/Infrastructure-as-Code)
+- [Docker Deployment]({% link Deployment/Docker.md %})
+- [Cloud Deployment]({% link Deployment/Cloud-Providers.md %})
+  - [AWS]({% link Deployment/AWS.md %})
+  - [Azure]({% link Deployment/Azure.md %})
+  - [GCP]({% link Deployment/GCP.md %})
+- [Infrastructure as Code]({% link Deployment/Infrastructure-as-Code.md %})
 
 ## Resources
 
@@ -78,36 +78,6 @@ Mixcore CMS is currently built on .NET 9.0 with the following key technologies:
 
 ## Additional Resources
 
-> The following resources are in development and will be available soon.
-
-### Best Practices
-Our Best Practices guide is currently being developed to provide:
-- Coding standards for Mixcore development
-- Performance optimization recommendations
-- Security implementation guidelines
-- Architectural patterns
-- Error handling strategies
-
-Coming soon: [Best Practices](Development/Best-Practices)
-
-### Troubleshooting Guide
-Our comprehensive troubleshooting guide will cover:
-- Common installation issues and solutions
-- Runtime error resolution
-- Performance troubleshooting
-- Database connection problems
-- Module and service integration issues
-- Deployment troubleshooting
-
-Coming soon: [Troubleshooting Guide](Troubleshooting)
-
-### Frequently Asked Questions
-Our FAQ section will answer common questions about:
-- Platform capabilities and limitations
-- Licensing and usage
-- Extending core functionality
-- Integration with third-party systems
-- Upgrading and migration
-- Performance considerations
-
-Coming soon: [FAQ](FAQ)
+- [Best Practices]({% link Development/Best-Practices.md %}) - Coding standards, architecture patterns, and best practices
+- [Troubleshooting Guide]({% link Troubleshooting.md %}) - Solutions to common issues and how to resolve them
+- [FAQ]({% link FAQ.md %}) - Answers to frequently asked questions about Mixcore CMS
